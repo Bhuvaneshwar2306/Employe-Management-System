@@ -1,0 +1,7 @@
+target/
+.metadata/
+bin/
+*.class
+*.log
+*.env
+.DS_Store
